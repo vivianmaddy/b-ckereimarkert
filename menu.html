@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menükarte · Bäckerei Markert</title>
+<meta name="description" content="Getränke- und Speisekarte der Bäckerei Markert — Kaffeespezialitäten, Kaltgetränke, Suppen, Panini, Wraps und mehr.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a href="index.html" class="brand">
+        <svg class="brand-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<path d="M24 6V42" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M24 10L18 6M24 10L30 6M24 16L18 12M24 16L30 12M24 22L18 18M24 22L30 18M24 28L18 24M24 28L30 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+        <span>MARKERT<span class="brand-sub">Bäckerei · Konditorei · Café</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+        <li><a href="index.html" class="nav-link">Startseite</a></li>
+        <li><a href="oeffnungszeiten.html" class="nav-link">Öffnungszeiten</a></li>
+        <li><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+        <li><a href="menu.html" class="nav-link active">Menükarte</a></li>
+        <li><a href="fruehstuecksbuffet.html" class="nav-link">Frühstücksbuffet</a></li>
+        <li><a href="eventlocation.html" class="nav-link">Eventlocation</a></li>
+        <li><a href="aktuelles.html" class="nav-link">Aktuelles</a></li>
+        <li><a href="impressionen.html" class="nav-link">Impressionen</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <span class="eyebrow">Genuss im Überblick</span>
+      <h1>Unsere Menükarte</h1>
+      <p class="lead">Von morgendlichem Kaffee bis zur herzhaften Stärkung zwischendurch — hier finden Sie unser gesamtes Angebot auf einen Blick. Für unser ausführliches Frühstücksangebot besuchen Sie gerne unsere <a href="fruehstuecksbuffet.html" style="color:var(--color-gold);border-bottom:1px solid var(--color-gold-light);">Frühstücksseite</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="menu-tabs">
+        <button class="menu-tab active" data-target="panel-getraenke">Getränke</button>
+        <button class="menu-tab" data-target="panel-essen">Essen &amp; Snacks</button>
+      </div>
+
+      <div class="menu-panel active" id="panel-getraenke">
+        <div class="menu-group">
+  <h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h11v6a5.5 5.5 0 0 1-5.5 5.5H10A5.5 5.5 0 0 1 4.5 14"/><path d="M16 9.5h1.5a2.5 2.5 0 0 1 0 5H16" fill="none"/><path d="M6 4.5c.5 1 .5 1.5-.3 2.3M9.5 4c.5 1 .5 1.5-.3 2.3M13 4.5c.5 1 .5 1.5-.3 2.3"/></svg>Heißgetränke</h3>
+  <div class="menu-item">
+  <span class="name">Kaffee</span>
+  <span class="dots"></span>
+  <span class="price">2,40 €</span>
+</div><div class="menu-item">
+  <span class="name">Kaffee Pott</span>
+  <span class="dots"></span>
+  <span class="price">3,20 €</span>
+</div><div class="menu-item">
+  <span class="name">Café au lait</span>
+  <span class="dots"></span>
+  <span class="price">3,60 €</span>
+</div><div class="menu-item">
+  <span class="name">Cappuccino</span>
+  <span class="dots"></span>
+  <span class="price">3,60 €</span>
+</div><div class="menu-item">
+  <span class="name">Espresso</span>
+  <span class="dots"></span>
+  <span class="price">1,70 €</span>
+</div><div class="menu-item">
+  <span class="name">Latte Macchiato</span>
+  <span class="dots"></span>
+  <span class="price">3,60 €</span>
+</div><div class="menu-item">
+  <span class="name">Heiße Schokolade</span>
+  <span class="dots"></span>
+  <span class="price">3,60 €</span>
+</div><div class="menu-item">
+  <span class="name">Tee</span>
+  <span class="dots"></span>
+  <span class="price">2,40 €</span>
+</div>
+</div><div class="menu-group">
+  <h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c8 1 13-4 14-14C10 6 5 10 5 19Z"/><path d="M6 18c3-4 6-7 12-11"/></svg>Kaltgetränke</h3>
+  <div class="menu-item">
+  <span class="name">Cola, Cola light, Cola zero, Fanta 0,5 l</span>
+  <span class="dots"></span>
+  <span class="price">3,80 €</span>
+</div><div class="menu-item">
+  <span class="name">Sprite, Mezzo Mix, Jo-Schorle 0,5 l</span>
+  <span class="dots"></span>
+  <span class="price">3,80 €</span>
+</div><div class="menu-item">
+  <span class="name">Wasser classic, medium, still 0,25 l</span>
+  <span class="dots"></span>
+  <span class="price">1,90 €</span>
+</div><div class="menu-item">
+  <span class="name">Wasser classic, medium 0,7 l</span>
+  <span class="dots"></span>
+  <span class="price">3,90 €</span>
+</div><div class="menu-item">
+  <span class="name">Pils, bayerisch Hell 0,33 l</span>
+  <span class="dots"></span>
+  <span class="price">2,90 €</span>
+</div><div class="menu-item">
+  <span class="name">Radler, alkoholfreies Radler 0,33 l</span>
+  <span class="dots"></span>
+  <span class="price">2,90 €</span>
+</div><div class="menu-item">
+  <span class="name">Weizen, alkoholfreies Weizen 0,5 l</span>
+  <span class="dots"></span>
+  <span class="price">3,70 €</span>
+</div><div class="menu-item">
+  <span class="name">Sekt 0,1 l</span>
+  <span class="dots"></span>
+  <span class="price">2,50 €</span>
+</div><div class="menu-item">
+  <span class="name">Piccolo 0,2 l</span>
+  <span class="dots"></span>
+  <span class="price">4,30 €</span>
+</div>
+</div>
+      </div>
+
+      <div class="menu-panel" id="panel-essen">
+        <div class="menu-group">
+  <h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4c-3.4 0-6 5-6 9.6C6 17.7 8.7 20 12 20s6-2.3 6-6.4C18 9 15.4 4 12 4Z"/></svg>Die Extras</h3>
+  <div class="menu-item">
+  <span class="name">1 gekochtes Ei</span>
+  <span class="dots"></span>
+  <span class="price">1,20 €</span>
+</div><div class="menu-item">
+  <span class="name">1 Obstsalat</span>
+  <span class="dots"></span>
+  <span class="price">3,70 €</span>
+</div><div class="menu-item">
+  <span class="name">Müsli mit Joghurt</span>
+  <span class="dots"></span>
+  <span class="price">3,70 €</span>
+</div><div class="menu-item">
+  <span class="name">Porridge klein</span>
+  <span class="dots"></span>
+  <span class="price">3,30 €</span>
+</div><div class="menu-item">
+  <span class="name">Porridge groß<span class="desc">wahlweise Schoko-Banane, Apfel</span></span>
+  <span class="dots"></span>
+  <span class="price">5,90 €</span>
+</div>
+</div><div class="menu-group">
+  <h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4c-3.4 0-6 5-6 9.6C6 17.7 8.7 20 12 20s6-2.3 6-6.4C18 9 15.4 4 12 4Z"/></svg>Rührei (bis 14 Uhr)</h3>
+  <div class="menu-item">
+  <span class="name">Rührei klassisch</span>
+  <span class="dots"></span>
+  <span class="price">4,30 €</span>
+</div><div class="menu-item">
+  <span class="name">Rührei mit Speck</span>
+  <span class="dots"></span>
+  <span class="price">4,80 €</span>
+</div><div class="menu-item">
+  <span class="name">Rührei mit Frühlingszwiebel u. Käse</span>
+  <span class="dots"></span>
+  <span class="price">4,80 €</span>
+</div><div class="menu-item">
+  <span class="name">Rührei Tomate und Mozzarella</span>
+  <span class="dots"></span>
+  <span class="price">4,80 €</span>
+</div>
+</div><div class="menu-group">
+  <h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16a8 8 0 0 1-16 0Z"/><path d="M9 12c0-2.5 1.5-4.5 3-4.5S15 9.5 15 12"/></svg>Suppen (bis 14 Uhr)</h3>
+  <div class="menu-item">
+  <span class="name">Kartoffelsuppe</span>
+  <span class="dots"></span>
+  <span class="price">4,10 €</span>
+</div><div class="menu-item">
+  <span class="name">Kürbissuppe</span>
+  <span class="dots"></span>
+  <span class="price">4,10 €</span>
+</div><div class="menu-item">
+  <span class="name">Lauchsuppe</span>
+  <span class="dots"></span>
+  <span class="price">4,10 €</span>
+</div><div class="menu-item">
+  <span class="name">Tomatensuppe</span>
+  <span class="dots"></span>
+  <span class="price">4,10 €</span>
+</div>
+</div><div class="menu-group">
+  <h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13c0-4 3.6-7 8-7s8 3 8 7c0 2.9-3.6 5.2-8 5.2S4 15.9 4 13Z"/><path d="M8.3 8.7l1.1 2.6M12 7.7v3.2M15.7 8.7l-1.1 2.6"/></svg>Panini (bis 14 Uhr)</h3>
+  <div class="menu-item">
+  <span class="name">Schinken, Pilze, Käse, Pesto</span>
+  <span class="dots"></span>
+  <span class="price">4,90 €</span>
+</div><div class="menu-item">
+  <span class="name">Tomaten, Mozzarella, Pesto</span>
+  <span class="dots"></span>
+  <span class="price">4,90 €</span>
+</div>
+</div><div class="menu-group">
+  <h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c8 1 13-4 14-14C10 6 5 10 5 19Z"/><path d="M6 18c3-4 6-7 12-11"/></svg>Wrap</h3>
+  <div class="menu-item">
+  <span class="name">Tomaten-Wrap, halb/ganz<span class="desc">getrocknete Tomaten, Mozzarella, Rucola</span></span>
+  <span class="dots"></span>
+  <span class="price">3,30 € / 6,10 €</span>
+</div><div class="menu-item">
+  <span class="name">Lachs-Wrap, halb/ganz<span class="desc">Lachs, Meerrettichcreme, Rucola</span></span>
+  <span class="dots"></span>
+  <span class="price">3,60 € / 6,60 €</span>
+</div>
+</div><div class="menu-group"><h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13c0-4 3.6-7 8-7s8 3 8 7c0 2.9-3.6 5.2-8 5.2S4 15.9 4 13Z"/><path d="M8.3 8.7l1.1 2.6M12 7.7v3.2M15.7 8.7l-1.1 2.6"/></svg>Heiße Theke <span style="font-weight:400;font-size:0.7rem;color:var(--color-brown-mid);text-transform:none;letter-spacing:0;">(so lange der Vorrat reicht)</span></h3><div class="menu-item">
+  <span class="name">Leberkäseweck</span>
+  <span class="dots"></span>
+  <span class="price">2,80 €</span>
+</div><div class="menu-item">
+  <span class="name">Pizza-Leberkäseweck</span>
+  <span class="dots"></span>
+  <span class="price">3,00 €</span>
+</div><div class="menu-item">
+  <span class="name">Schnitzel-Brötchen</span>
+  <span class="dots"></span>
+  <span class="price">4,90 €</span>
+</div></div>
+      </div>
+
+      <p class="menu-stand">Stand: 04.08.2025 · Preisänderungen &amp; Irrtümer vorbehalten</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand">MARKERT</div>
+          <p>Bäckerei · Konditorei · Café<br>Handwerkliche Backkunst aus Eschau &amp; Elsenfeld — seit Generationen mit Leidenschaft gebacken.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Startseite</a></li>
+            <li><a href="menu.html">Menükarte</a></li>
+            <li><a href="fruehstuecksbuffet.html">Frühstücksbuffet</a></li>
+            <li><a href="eventlocation.html">Eventlocation</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Service</h4>
+          <ul>
+            <li><a href="oeffnungszeiten.html">Öffnungszeiten</a></li>
+            <li><a href="aktuelles.html">Aktuelles</a></li>
+            <li><a href="impressionen.html">Impressionen</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontakt</h4>
+          <ul>
+            <li><a href="kontakt.html#eschau">Filiale Eschau</a></li>
+            <li><a href="kontakt.html#elsenfeld">Filiale Elsenfeld</a></li>
+            <li><a href="mailto:baeckereimarkert@gmx.de">baeckereimarkert@gmx.de</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year"></span> Bäckerei Markert — Eschau &amp; Elsenfeld</span>
+        <span><a href="impressum.html">Impressum</a> &nbsp;·&nbsp; <a href="datenschutz.html">Datenschutz</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
