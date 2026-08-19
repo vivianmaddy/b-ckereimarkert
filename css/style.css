@@ -4,18 +4,18 @@
    ========================================================================== */
 
 :root {
-  --color-bg: #fdf8f0;
-  --color-bg-alt: #f6ecdd;
-  --color-cream: #f3e8d6;
-  --color-brown-dark: #3b2415;
-  --color-brown: #5c3b24;
-  --color-brown-mid: #8a6238;
-  --color-gold: #c8944a;
-  --color-gold-light: #dcb677;
-  --color-line: #e2cfa8;
+  --color-bg: #fdf8ef;
+  --color-bg-alt: #f5e9d8;
+  --color-cream: #f0e2cb;
+  --color-brown-dark: #3d2a17;
+  --color-brown: #6b4426;
+  --color-brown-mid: #9c6b3d;
+  --color-gold: #c1874e;
+  --color-gold-light: #d9a86e;
+  --color-line: #e6d3b0;
   --color-white: #fffdf9;
-  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
-  --font-script: "Cormorant Garamond", Georgia, serif;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-script: "Fraunces", Georgia, serif;
   --font-body: "Jost", "Segoe UI", sans-serif;
   --max-width: 1180px;
   --radius: 4px;
@@ -58,15 +58,16 @@ a {
 
 h1, h2, h3, h4 {
   font-family: var(--font-display);
-  font-weight: 700;
+  font-weight: 600;
   color: var(--color-brown-dark);
   margin: 0 0 0.5em;
-  letter-spacing: 0.01em;
+  letter-spacing: -0.01em;
+  line-height: 1.05;
 }
 
-h1 { font-size: clamp(2.2rem, 4vw, 3.2rem); }
-h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); }
-h3 { font-size: 1.3rem; }
+h1 { font-size: clamp(2.8rem, 6vw, 4.6rem); font-weight: 600; letter-spacing: -0.02em; }
+h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); font-weight: 600; letter-spacing: -0.015em; }
+h3 { font-size: 1.35rem; font-weight: 600; }
 
 p {
   margin: 0 0 1em;
@@ -85,7 +86,8 @@ p {
 .script {
   font-family: var(--font-script);
   font-style: italic;
-  font-weight: 500;
+  font-weight: 600;
+  font-optical-sizing: auto;
 }
 
 /* ---------- Ornament divider ---------- */
