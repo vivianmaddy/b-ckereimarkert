@@ -193,7 +193,7 @@ p {
 /* ---------- Hero ---------- */
 .hero {
   position: relative;
-  padding: 70px 0 90px;
+  padding: 70px 0 40px;
   overflow: hidden;
   background:
     radial-gradient(circle at 15% 20%, rgba(200, 148, 74, 0.14), transparent 45%),
@@ -251,7 +251,11 @@ p {
 }
 .hero-copy-centered .hero-sub { margin-left: auto; margin-right: auto; }
 
-.hero-media-wide { margin-top: 48px; }
+.hero-media-wide {
+  max-width: var(--max-width);
+  margin: 48px auto 0;
+  padding: 0 28px;
+}
 .hero-media-wide img { aspect-ratio: 16 / 9; }
 
 @media (max-width: 900px) {
@@ -260,6 +264,19 @@ p {
   .hero-copy .btn-row { justify-content: center; }
   .hero-sub { margin: 0 auto 1.8em; }
   .hero-media { order: -1; max-width: 420px; margin: 0 auto; }
+}
+
+@media (max-width: 720px) {
+  .hero { padding-bottom: 28px; }
+  .hero-media-wide {
+    max-width: none;
+    padding: 0;
+    margin-top: 36px;
+  }
+  .hero-media-wide img {
+    border-radius: 0;
+    box-shadow: none;
+  }
 }
 
 .btn {
