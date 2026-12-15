@@ -474,6 +474,13 @@ section.alt {
   gap: 40px;
   margin-top: 2em;
 }
+.locations-grid.three { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 960px) {
+  .locations-grid.three { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 720px) {
+  .locations-grid.three { grid-template-columns: 1fr; }
+}
 
 /* ---------- Instagram phone preview ---------- */
 .ig-preview {
