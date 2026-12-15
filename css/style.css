@@ -244,6 +244,16 @@ p {
   display: block;
 }
 
+.hero-copy-centered {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.hero-copy-centered .hero-sub { margin-left: auto; margin-right: auto; }
+
+.hero-media-wide { margin-top: 48px; }
+.hero-media-wide img { aspect-ratio: 16 / 9; }
+
 @media (max-width: 900px) {
   .hero-inner { grid-template-columns: 1fr; }
   .hero-copy { text-align: center; }
